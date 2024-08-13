@@ -1,6 +1,16 @@
 
 <details>
-<summary>📝 1주차 주간 회고</summary>
+<summary>📝소</summary>
+<div markdown="1">
+
+- [[🧾 프로젝트 소개]]
+- [[👨🏻‍💻 팀원 소개]]
+- [[👨🏻‍💻 기술 스택 소개]]
+
+</div>
+</details>
+<details>
+<summary>📝 SML 회고</summary>
 <div markdown="1">
 
 - [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
