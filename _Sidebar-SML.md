@@ -1,6 +1,6 @@
 
 <details>
-<summary>📝소</summary>
+<summary>📝소개</summary>
 <div markdown="1">
 
 - [[🧾 프로젝트 소개]]
