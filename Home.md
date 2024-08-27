@@ -24,6 +24,7 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 # 주요 기능 설명
 ### [메인페이지]
 ![main1](https://github.com/user-attachments/assets/82450a17-54ad-424e-a0ab-c494fbe8bd3f)
+
 - 우측 퀵메뉴 아이콘 클릭으로 간단한 편의 서비스를 이용할 수 있습니다.
 - 홈페이지 글자 확대, 축소
 - 채팅 상담
@@ -31,7 +32,7 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 
 ### [회원가입과 로그인]
 
-<이미지 추가 예정>
+
 
 - 회원가입시 동일한 아이디가 있는지 유효성 검사를 진행합니다.
 - 주소 API를 활용하여 주소를 검색할 수 있습니다.
@@ -40,29 +41,34 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
  
 ### [마이페이지]
 
-<이미지 추가 예정>
+<img src="https://github.com/user-attachments/assets/0ec3e497-b3d9-4815-bdeb-30562f5f3274" alt="member1" width="1000"/>
 
-- 회원 로그인 시 우측 상단 마이페이지를 이용할 수 있습니다.
-- 기본적인 정보 수정을 할 수 있습니다.
+![member2](https://github.com/user-attachments/assets/57103425-43c5-4274-b486-38a0382acd37)
+- 회원정보 수정, 수강신청 내역, 적립금 내역 확인, 출석체크를 할 수 있습니다.
 - 포인트 적립 내용을 확인할 수 있습니다.
-- 출석을 체크하고 관리합니다.
+- 출석을 체크하고 관리합니다. 출석은 로그인 시 1회만 가능합니다.
 
 ### [공지사항]
 
-<이미지 추가 예정>
+<img src="https://github.com/user-attachments/assets/7fdc6e28-113e-4aa1-baef-12f47f5b3f98" alt="notice2" width="600"/>
+<img src="https://github.com/user-attachments/assets/19e3b445-53e0-4b5e-9661-5d34e943ff10" alt="notice1" height="300" width="500"/>
 
-- 관리자만 글을 작성 및 수정, 삭제 할 수 있습니다.
+- 관리자만 글을 작성 및 수정, 삭제 할 수 있으며 카테고리별로 글을 작성하고 검색할 수 있습니다.
 - 회원은 공지사항을 확인하고 마음에 드는 글에 좋아요 버튼을 눌러 의견을 표현할 수 있습니다.
 - 글을 클릭할 때마다 공지글의 조회수가 누적됩니다.
 
 ### [커뮤니티]
 
-<이미지 추가 예정>
+<img src="https://github.com/user-attachments/assets/188ecf76-42fc-45b4-a117-f1def14a6efd" alt="community1" height="500" width="600"/>
+<img src="https://github.com/user-attachments/assets/5226559a-cfa0-4c43-aa87-345ee1cadda3" alt="community2" height="200" width="400"/>
+
+<img src="https://github.com/user-attachments/assets/94cc1f02-d132-4f54-9e37-5082920dc1b8" alt="community4" width="500"/>
+<img src="https://github.com/user-attachments/assets/cd9da166-d8c3-4a6e-b49b-5221f779d01d" alt="community3" width="500"/>
 
 - 회원이 직접 글을 작성하는 커뮤니티 페이지입니다.
 - 로그인한 회원만 게시글을 등록, 수정, 삭제 할 수 있고 비밀글 체크 기능을 통해 비밀글로 등록할 수 있습니다.
 - ckEditor API로 사진 추가 링크 첨부 및 글자 꾸미기 등 추가적인 기능을 활용할 수 있습니다.
-- 상세 페이지에서 게시글 내용을 확인하고, 댓글을 달 수 있습니다.
+- 상세 페이지에서 게시글 내용을 확인하고, 댓글을 달 수 있습니다.
 
 ### [수강신청]
 
