@@ -69,10 +69,8 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 - 상세 페이지에서 게시글 내용을 확인하고, 댓글을 달 수 있습니다.
 
 ### [수강신청]
-<div style="display: flex;">
-  <img src="https://github.com/user-attachments/assets/ef82700f-1932-4f55-8798-05b8bb8c35b6" alt="course1" height="400" width="500"/>
-  <img src="https://github.com/user-attachments/assets/dc130c02-8099-45d8-923c-4b97b92407e3" alt="course2" height="400" width="500"/>
-</div>
+<img src="https://github.com/user-attachments/assets/ef82700f-1932-4f55-8798-05b8bb8c35b6" alt="course1" height="300" width="400"/>
+<img src="https://github.com/user-attachments/assets/dc130c02-8099-45d8-923c-4b97b92407e3" alt="course2" height="300" width="400"/>
 
 
 - 관리자는 수업을 추가, 수정, 삭제 할 수 있고 강사 정보를 관리할 수 있습니다.
