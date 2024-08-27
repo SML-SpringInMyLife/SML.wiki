@@ -41,7 +41,7 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
  
 ### [마이페이지]
 
-<img src="https://github.com/user-attachments/assets/0ec3e497-b3d9-4815-bdeb-30562f5f3274" alt="member1" width="1000"/>
+<img src="https://github.com/user-attachments/assets/0ec3e497-b3d9-4815-bdeb-30562f5f3274" alt="member1" width="800"/>
 
 ![member2](https://github.com/user-attachments/assets/57103425-43c5-4274-b486-38a0382acd37)
 - 회원정보 수정, 수강신청 내역, 적립금 내역 확인, 출석체크를 할 수 있습니다.
@@ -50,7 +50,7 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 
 ### [공지사항]
 
-<img src="https://github.com/user-attachments/assets/7fdc6e28-113e-4aa1-baef-12f47f5b3f98" alt="notice2" width="500"/>
+<img src="https://github.com/user-attachments/assets/7fdc6e28-113e-4aa1-baef-12f47f5b3f98" alt="notice2" width="400"/>
 <img src="https://github.com/user-attachments/assets/19e3b445-53e0-4b5e-9661-5d34e943ff10" alt="notice1" height="300" width="400"/>
 
 - 관리자만 글을 작성 및 수정, 삭제 할 수 있으며 카테고리별로 글을 작성하고 검색할 수 있습니다.
@@ -60,8 +60,8 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 ### [커뮤니티]
 <img src="https://github.com/user-attachments/assets/8f8f66d3-aa8d-4381-9263-9c167955458c" alt="community5" height="600" width="800"/>
 
-<img src="https://github.com/user-attachments/assets/94cc1f02-d132-4f54-9e37-5082920dc1b8" alt="community4" width="500"/>
-<img src="https://github.com/user-attachments/assets/cd9da166-d8c3-4a6e-b49b-5221f779d01d" alt="community3" width="500"/>
+<img src="https://github.com/user-attachments/assets/94cc1f02-d132-4f54-9e37-5082920dc1b8" alt="community4" width="400"/>
+<img src="https://github.com/user-attachments/assets/cd9da166-d8c3-4a6e-b49b-5221f779d01d" alt="community3" width="400"/>
 
 - 회원이 직접 글을 작성하는 커뮤니티 페이지입니다.
 - 로그인한 회원만 게시글을 등록, 수정, 삭제 할 수 있고 비밀글 체크 기능을 통해 비밀글로 등록할 수 있습니다.
@@ -77,8 +77,8 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 - 회원은 원하는 수업을 신청할 수 있고, 수강 신청 완료 시 포인트가 차감됩니다.
 
 ### [관리자]
-<img src="https://github.com/user-attachments/assets/f062aaf4-a51f-4e94-a977-aa3efedb86fd" alt="admin1" height="400" width="500"/>
-<img src="https://github.com/user-attachments/assets/ae6d509e-a239-41b4-8b18-17dcf7dfd8f1" alt="admin2" height="400" width="500"/>
+<img src="https://github.com/user-attachments/assets/f062aaf4-a51f-4e94-a977-aa3efedb86fd" alt="admin1" height="300" width="400"/>
+<img src="https://github.com/user-attachments/assets/ae6d509e-a239-41b4-8b18-17dcf7dfd8f1" alt="admin2" height="300" width="400"/>
 <img src="https://github.com/user-attachments/assets/d79ed054-e1fc-4cd4-acd4-a3ecdecb95e6" alt="admin3" height="500" />
 
 - 관리자 페이지에서 년/월/연령대별 회원 통계와 가입현황 차트를 확인할 수 있습니다.
@@ -88,8 +88,8 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 
 
 ### [실시간 채팅]
-<img src="https://github.com/user-attachments/assets/e3ddaace-e000-44b1-89db-f0c9f7ad1ec9" alt="chat1" height="400" width="500"/>
-<img src="https://github.com/user-attachments/assets/997ef069-a974-4621-b96c-5112fa2668c7" alt="chat2" height="400" width="500"/>
+<img src="https://github.com/user-attachments/assets/e3ddaace-e000-44b1-89db-f0c9f7ad1ec9" alt="chat1" height="300" width="400"/>
+<img src="https://github.com/user-attachments/assets/997ef069-a974-4621-b96c-5112fa2668c7" alt="chat2" height="300" width="400"/>
 
 - WebSocket을 활용한 실시간 채팅 기능
 - 퀵메뉴 채팅 아이콘 클릭시 채팅창이 활성화 됩니다.
@@ -98,16 +98,16 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 - 관리자 페이지에서 채팅상담관리 메뉴를 통해 상담내역을 조회할 수 있습니다.
 
 ### [SMS]
-<img src="https://github.com/user-attachments/assets/f5761e1d-dc02-4275-807c-dc2954c08818" alt="sms1" height="400" width="300"/>
-<img src="https://github.com/user-attachments/assets/711cf1ed-3550-4c7f-8cbc-8c0ca8d8ce47" alt="sms2" height="400" width="700"/>
+<img src="https://github.com/user-attachments/assets/f5761e1d-dc02-4275-807c-dc2954c08818" alt="sms1" height="300" width="200"/>
+<img src="https://github.com/user-attachments/assets/711cf1ed-3550-4c7f-8cbc-8c0ca8d8ce47" alt="sms2" height="300" width="600"/>
 <img src="https://github.com/user-attachments/assets/2472abba-88e5-4043-be35-439eb950f6e4" alt="sms3" height="500" width="600"/>
 
 - CoolSMS API를 연동하여 회원에게 문자 발송을 합니다.
 - 관리자페이지-SMS 관리 메뉴에서 문자를 발송하고 발송한 문자 내용을 확인할 수 있습니다.
 
 ### [위치 검색]
-<img src="https://github.com/user-attachments/assets/682026b2-a978-4f13-83a2-76d69b79ca58" alt="guide3" height="250" width="500"/>
-<img src="https://github.com/user-attachments/assets/6800b8f3-0e15-4475-8f01-350688ec2f58" alt="guide4" height="250" width="500"/>
+<img src="https://github.com/user-attachments/assets/682026b2-a978-4f13-83a2-76d69b79ca58" alt="guide3" height="250" width="400"/>
+<img src="https://github.com/user-attachments/assets/6800b8f3-0e15-4475-8f01-350688ec2f58" alt="guide4" height="250" width="400"/>
 
 - KakaoMap API를 활용한 지도를 확인할 수 있습니다.
 - Geolocation API를 이용하여 사용자 위치 중심의 검색 결과가 지도 위에 표시됩니다.
