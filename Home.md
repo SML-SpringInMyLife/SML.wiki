@@ -125,8 +125,6 @@ SML은 노인을 위한 커뮤니티로 노인들의 사회적 고립을 해결�
 
 ### [API]
 
-<이미지 추가 예정>
-
 - 프로젝트에서 사용한 API 요약
 - 회원가입: Daum Postcode API
 - 커뮤니티: ckEditor API
